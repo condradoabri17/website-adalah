@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Pacifico&family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app">
+
+<div class="slide active">
+  <div class="card">
+    <h1>ScrapBook For MY LUV <3</h1>
+    <p>Hai sayanggg aku, selamat datang di Scrapbook digital ini. Sebelum masuk aku mau ucapin HAPPY ANIVERSARY for 1 YEARS ❤️. perjalanan kita gak mudah, tetap sama aku yawww.....</p>
+    <img src="home.png" alt="gambar1">
+    <p>Tap layarnya untuk next yaaw... 😘</p>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="card">
+    <p>Fill the heart to continue</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="card no-radius" style="position:relative;">
+    <img src="dua.png" class="corner-img" alt="">
+    <img src="tiga.png" class="corner-img-left" alt="">
+    <h3>A Letter</h3>
+    <h1>FOR YOU</h1>
+    <p class="p-judul">Haii dibaca pesan ini yaaaw</p> 
+    <p class="p-isi"> Hai sayanggg sebelum masuk lebih jauh aku mau makasihh bangettt karenaa kamu udah selalu ada buat aku. Kamu jadi alasan kenapa hari-hari aku yang berattt bangett bisaa ringan lagi. semua karena kamu sayanggg, aku bahagia aku senangg aku sayanggg banget sama kamuu, aku bersyukur bisa ketemu kamu kamu anugerah buat aku 🤗🤗 </p> 
+    <p class="p-akhir">Loveuuuuu from Abeii</p>
+  </div>
+</div>
+
+
+<div class="slide">
+  <div class="special-card">
+
+    <!-- DOT DI DALAM KARTU -->
+    <div class="btn-dot inside" id="nextSpecial"></div>
+
+    <h2 class="sc-title">Special Notes</h2>
+
+    <div class="sc-header">
+      <span>FROM: Me</span>
+      <span>TO: My Love</span>
+    </div>
+
+    <div class="sc-content">
+    <p class="sc-for">FOR YOU ˚♡</p>
+
+    <img id="specialImg" src="card/cat-cute.gif" class="sc-character" alt="special">
+
+    <!-- TEKS DINAMIS -->
+    <p id="specialText" class="sc-text">
+        Trimakasihh ya udah berusaha menjadi yang TERBAIK 🤍
+    </p>
+    </div>
+
+
+    <div class="sc-footer">
+      <div>
+        <small>DATED: Now</small><br>
+        <small>VALID FOR: Forever</small>
+      </div>
+      <div class="sc-heart">❤</div>
+    </div>
+
+    <p class="sc-love">with love, Abeii ♡</p>
+
+  </div>
+</div>
+
+<div class="slide">
+  <div class="card music-player">
+
+    <h2 class="music-title">Songs Dedicated To You ❤️</h2>
+
+    <div class="music-cover">
+      <img id="musicCover" src="song/blue.jpg" alt="cover">
+    </div>
+
+    <p class="music-name" id="musicName">Blue</p>
+    <p class="music-artist" id="musicArtist">Yung Kai</p>
+
+    <audio id="audio"></audio>
+    <div class="music-controls">
+        <button id="prevBtn">⏮</button>
+        <button id="playBtn">▶</button>
+        <button id="nextBtn">⏭</button>
+    </div>
+
+    <!-- MINI MESSAGE CARD -->
+    <div class="song-note" id="songNote">
+        Nahh this is lagu jaman PDKT wkwkwkw. Waktu aku lagi PDKT ama kamu lagu ini lagi viral. Makanya tiap dengerin lagu ini keingat kamunya hehehehe...🤍
+    </div>
+
+
+    <!-- DOT NEXT KE PAP (HANYA MUNCUL DI LAGU TERAKHIR) -->
+    <div class="btn-dot inside" id="nextPap" style="display:none;"></div>
+
+  </div>
+</div>
+
+<div class="slide">
+  <div class="special-card">
+
+    <div class="btn-dot inside" id="nextPapImg"></div>
+
+    <h2 class="sc-title">My Favorite Photo 💕</h2>
+
+    <div class="sc-content">
+      <img id="papImg" src="pap/pap5.jpg" class="sc-character" alt="pap">
+
+      <p class="sc-text" id="papText">
+        Pap favorit nomor 1 🤍
+      </p>
+    </div>
+
+    <p class="sc-love">but no matter what, all of your photos are still my favorite ♡</p>
+
+  </div>
+</div>
+
+
+<div class="slide">
+  <div class="card moments-card">
+
+    <!-- TOMBOL MERAH -->
+    <div class="btn-dot inside moments-next" id="nextMoment"></div>
+
+    <h2 class="moments-title">Our Moments 💕</h2>
+
+    <div class="moments-content">
+      <img id="momentImg" src="moment/moment (1).jpg" alt="moment">
+    </div>
+    <p class="sc-love">setiap moment bersama kamu adalah yang aku paling syukuri ♡</p>
+  </div>
+</div>
+
+
+
+<div class="slide">
+  <div class=" card thanks-card">
+
+    <h2 class="thanks-small">FOR MY LOVE ♡</h2>
+
+    <h1 class="thanks-title">Thank You</h1>
+    <h3 class="thanks-sub">FOR BEING MINE ❤️</h3>
+
+    <p class="thanks-text">
+      I hope this little space made you smile.<br>
+      You are my favorite part of every day.
+    </p>
+
+    <!-- HELLO KITTY (placeholder) -->
+    <img src="home.png" alt="hello kitty" class="thanks-img">
+
+    <p class="thanks-footer">
+      with all my love <br>
+      Abeii ♡
+    </p>
+
+  </div>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
